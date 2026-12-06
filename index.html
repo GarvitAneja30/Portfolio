@@ -30,7 +30,7 @@
                     <div style="width: fit-content;">
                         <span class="technologies typewriter2" id="typewriter2"></span>
                     </div>
-                    <p class="technologies courses-line">Courses: DSA • OOPS • Operating Systems • DBMS • Computer Networks • Cloud Architecture (AWS) • Web Development</p>
+                    <p class="courses-line"><span class="courses-label">Coursework:</span> DSA • OOPS • Operating Systems • DBMS • Computer Networks • Cloud Architecture (AWS) • Web Development</p>
                     <div class="button_container">
                         <a href="Resume.pdf" download class="btn" target="_blank">⬇ Resume</a>
                         <a href="Projects.html" class="btn" target="_blank">  Projects  </a>
@@ -94,6 +94,19 @@
 
                 typeEffect();
             }
+
+            const nameEl = document.querySelector(".name");
+            const fullName = nameEl.textContent;
+            nameEl.textContent = "";
+            let n = 0;
+            (function typeName() {
+                nameEl.textContent = fullName.substring(0, ++n);
+                if (n < fullName.length) {
+                    setTimeout(typeName, 120);
+                } else {
+                    setTimeout(() => nameEl.classList.add("typed"), 1200);
+                }
+            })();
 
             startTypewriter(document.getElementById("typewriter2"), [
                 "HTML • CSS • JAVASCRIPT • REACT • Node JS",
