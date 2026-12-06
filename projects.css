@@ -56,6 +56,7 @@ nav a:hover::after {
 
 nav a:hover {
   transform: translateY(-2px);
+  color: #6FDCBF;
 }
 
 h1 {
@@ -239,11 +240,19 @@ footer {
 }
 
 #backToTop {
-  padding: 10px 16px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
   border: none;
-  border-radius: 8px;
   background: #6FDCBF;
+  color: #333;
   cursor: pointer;
+  transition: 0.3s;
+}
+
+#backToTop:hover {
+  transform: translateY(-3px);
+  background: #fff;
 }
 
 .dark img[src*="Github"] {
