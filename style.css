@@ -211,6 +211,8 @@ nav a:hover {
 
 .typewriter2 {
   display: block;
+  line-height: 1.5;
+  min-height: 1.5em;
   white-space: nowrap;
   border-right: 2px solid #6FDCBF;
   padding-right: 5px;
